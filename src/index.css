@@ -1,0 +1,60 @@
+:root {
+  --text: #ffe6c0;
+  --orange: #e39827; 
+  --grey-1: #242324;
+  --grey-2: #313131;
+  --grey-3: #414040;
+  --grey-4: #8e8e8e;
+  --outset:
+    inset 0px 2px 1px -1px #fff6,
+    inset 0px -2px 2px 1px #000e,
+    0px 0px 5px 0px #000e;
+  --inset:
+    0px 2px 1px -1px #fff6,
+    0px -2px 2px 1px #000e,
+    inset 0px 0px 5px 0px #000e;
+  font-family: 'Titillium Web', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.factorio-container-1 {
+  background-color: var(--grey-1);
+}
+.factorio-container-2 {
+  background-color: var(--grey-2);
+}
+.factorio-container-3 {
+  background-color: var(--grey-3);
+}
+.factorio-container-4 {
+  background-color: var(--grey-4);
+}
+
+.factorio-container-1,
+.factorio-container-2,
+.factorio-container-3,
+.factorio-container-4 {
+  box-shadow: var(--outset);
+}
+
+.factorio-container-1.inset,
+.factorio-container-2.inset,
+.factorio-container-3.inset,
+.factorio-container-4.inset {
+  box-shadow: var(--inset);
+}
+
+.clickable {
+  cursor: pointer;
+}
+.clickable:hover {
+  background-color: var(--orange);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}

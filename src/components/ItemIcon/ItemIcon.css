@@ -1,0 +1,22 @@
+.icon-large,
+.icon-medium,
+.icon-small {
+    display: inline-block;
+}
+
+.icon-large {
+    width: 64px;
+    height: 64px;
+}
+
+.icon-medium {
+    width: 32px;
+    height: 32px;
+    background-position-x: -64px;
+}
+
+.icon-small {
+    width: 16px;
+    height: 16px;
+    background-position-x: -96px;
+}

@@ -1,0 +1,42 @@
+.recipe-node {
+    color: var(--text);
+    width: 300px;
+    padding: 10px 12px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.card-content {
+    padding: 12px;
+    cursor: default;
+}
+
+.recipes-section,
+.crafters-section,
+.ingredients-secton {
+    margin-bottom: 12px;
+}
+
+.crafters-section {
+    display: flex;
+}
+
+.crafter {
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    width: 100%;
+}
+
+.ingredient {
+    color: black;
+    padding: 4px;
+    display: flex;
+    justify-content: space-between;
+}

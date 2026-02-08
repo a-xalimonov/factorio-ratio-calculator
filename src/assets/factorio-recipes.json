@@ -1,0 +1,4530 @@
+[
+    {
+        "id": "speed-module",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "speed-module",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "speed-module-2",
+        "time": 30,
+        "input": [
+            {
+                "itemId": "speed-module",
+                "amount": 4
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "speed-module-2",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "speed-module-3",
+        "time": 60,
+        "input": [
+            {
+                "itemId": "speed-module-2",
+                "amount": 4
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "speed-module-3",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "productivity-module",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "productivity-module",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "productivity-module-2",
+        "time": 30,
+        "input": [
+            {
+                "itemId": "productivity-module",
+                "amount": 4
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "productivity-module-2",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "productivity-module-3",
+        "time": 60,
+        "input": [
+            {
+                "itemId": "productivity-module-2",
+                "amount": 4
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "productivity-module-3",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "efficiency-module",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "efficiency-module",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "efficiency-module-2",
+        "time": 30,
+        "input": [
+            {
+                "itemId": "efficiency-module",
+                "amount": 4
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "efficiency-module-2",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "efficiency-module-3",
+        "time": 60,
+        "input": [
+            {
+                "itemId": "efficiency-module-2",
+                "amount": 4
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "efficiency-module-3",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "bulk-inserter",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 15
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 15
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 1
+            },
+            {
+                "itemId": "fast-inserter",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "bulk-inserter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "basic-oil-processing",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "crude-oil",
+                "amount": 100
+            }
+        ],
+        "output": [
+            {
+                "itemId": "petroleum-gas",
+                "amount": 45
+            }
+        ],
+        "category": "oil-processing"
+    },
+    {
+        "id": "advanced-oil-processing",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "water",
+                "amount": 50
+            },
+            {
+                "itemId": "crude-oil",
+                "amount": 100
+            }
+        ],
+        "output": [
+            {
+                "itemId": "heavy-oil",
+                "amount": 25
+            },
+            {
+                "itemId": "light-oil",
+                "amount": 45
+            },
+            {
+                "itemId": "petroleum-gas",
+                "amount": 55
+            }
+        ],
+        "category": "oil-processing"
+    },
+    {
+        "id": "coal-liquefaction",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "coal",
+                "amount": 10
+            },
+            {
+                "itemId": "heavy-oil",
+                "amount": 25
+            },
+            {
+                "itemId": "steam",
+                "amount": 50
+            }
+        ],
+        "output": [
+            {
+                "itemId": "heavy-oil",
+                "amount": 90
+            },
+            {
+                "itemId": "light-oil",
+                "amount": 20
+            },
+            {
+                "itemId": "petroleum-gas",
+                "amount": 10
+            }
+        ],
+        "category": "oil-processing"
+    },
+    {
+        "id": "heavy-oil-cracking",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "water",
+                "amount": 30
+            },
+            {
+                "itemId": "heavy-oil",
+                "amount": 40
+            }
+        ],
+        "output": [
+            {
+                "itemId": "light-oil",
+                "amount": 30
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "light-oil-cracking",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "water",
+                "amount": 30
+            },
+            {
+                "itemId": "light-oil",
+                "amount": 30
+            }
+        ],
+        "output": [
+            {
+                "itemId": "petroleum-gas",
+                "amount": 20
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "sulfuric-acid",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "sulfur",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "water",
+                "amount": 100
+            }
+        ],
+        "output": [
+            {
+                "itemId": "sulfuric-acid",
+                "amount": 50
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "plastic-bar",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "petroleum-gas",
+                "amount": 20
+            },
+            {
+                "itemId": "coal",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "plastic-bar",
+                "amount": 2
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "solid-fuel-from-light-oil",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "light-oil",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "solid-fuel",
+                "amount": 1
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "solid-fuel-from-petroleum-gas",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "petroleum-gas",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "solid-fuel",
+                "amount": 1
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "solid-fuel-from-heavy-oil",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "heavy-oil",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "solid-fuel",
+                "amount": 1
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "sulfur",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "water",
+                "amount": 30
+            },
+            {
+                "itemId": "petroleum-gas",
+                "amount": 30
+            }
+        ],
+        "output": [
+            {
+                "itemId": "sulfur",
+                "amount": 2
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "lubricant",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "heavy-oil",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "lubricant",
+                "amount": 10
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "barrel",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "barrel",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "night-vision-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "night-vision-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "belt-immunity-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "belt-immunity-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "energy-shield-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "energy-shield-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "energy-shield-mk2-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "energy-shield-equipment",
+                "amount": 10
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "energy-shield-mk2-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "battery-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "battery",
+                "amount": 5
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "battery-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "battery-mk2-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "battery-equipment",
+                "amount": 10
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 15
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "battery-mk2-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "solar-panel-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "solar-panel",
+                "amount": 1
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 2
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "solar-panel-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "fission-reactor-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "processing-unit",
+                "amount": 200
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 50
+            },
+            {
+                "itemId": "uranium-fuel-cell",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "fission-reactor-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "personal-laser-defense-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "processing-unit",
+                "amount": 20
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 5
+            },
+            {
+                "itemId": "laser-turret",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "personal-laser-defense-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "discharge-defense-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "processing-unit",
+                "amount": 5
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 20
+            },
+            {
+                "itemId": "laser-turret",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "discharge-defense-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "exoskeleton-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "processing-unit",
+                "amount": 10
+            },
+            {
+                "itemId": "electric-engine-unit",
+                "amount": 30
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "exoskeleton-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "personal-roboport-equipment",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 10
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 40
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 20
+            },
+            {
+                "itemId": "battery",
+                "amount": 45
+            }
+        ],
+        "output": [
+            {
+                "itemId": "personal-roboport-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "personal-roboport-mk2-equipment",
+        "time": 20,
+        "input": [
+            {
+                "itemId": "personal-roboport-equipment",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 100
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "personal-roboport-mk2-equipment",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "laser-turret",
+        "time": 20,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 20
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 20
+            },
+            {
+                "itemId": "battery",
+                "amount": 12
+            }
+        ],
+        "output": [
+            {
+                "itemId": "laser-turret",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "flamethrower-turret",
+        "time": 20,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 30
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 15
+            },
+            {
+                "itemId": "pipe",
+                "amount": 10
+            },
+            {
+                "itemId": "engine-unit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "flamethrower-turret",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "artillery-turret",
+        "time": 40,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 60
+            },
+            {
+                "itemId": "concrete",
+                "amount": 60
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 40
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "artillery-turret",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "gun-turret",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "gun-turret",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "wooden-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "wood",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "wooden-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "display-panel",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "display-panel",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "iron-stick",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "iron-stick",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "stone-furnace",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "stone",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "stone-furnace",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "boiler",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "stone-furnace",
+                "amount": 1
+            },
+            {
+                "itemId": "pipe",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "boiler",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "steam-engine",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 8
+            },
+            {
+                "itemId": "pipe",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "steam-engine",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "iron-gear-wheel",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "electronic-circuit",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 3
+            }
+        ],
+        "output": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "transport-belt",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "transport-belt",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "electric-mining-drill",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "electric-mining-drill",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "burner-mining-drill",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 3
+            },
+            {
+                "itemId": "stone-furnace",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 3
+            }
+        ],
+        "output": [
+            {
+                "itemId": "burner-mining-drill",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "inserter",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "inserter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "fast-inserter",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "inserter",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "fast-inserter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "long-handed-inserter",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "inserter",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "long-handed-inserter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "burner-inserter",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "burner-inserter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "pipe",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "pipe",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "offshore-pump",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "pipe",
+                "amount": 3
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "offshore-pump",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "copper-cable",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "copper-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "copper-cable",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "small-electric-pole",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "wood",
+                "amount": 1
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "small-electric-pole",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "pistol",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "copper-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "pistol",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "submachine-gun",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "submachine-gun",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "firearm-magazine",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "firearm-magazine",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "light-armor",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 40
+            }
+        ],
+        "output": [
+            {
+                "itemId": "light-armor",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "radar",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "radar",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "small-lamp",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 1
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 3
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "small-lamp",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "pipe-to-ground",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "pipe",
+                "amount": 10
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "pipe-to-ground",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "assembling-machine-1",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 9
+            }
+        ],
+        "output": [
+            {
+                "itemId": "assembling-machine-1",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "repair-pack",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "repair-pack",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "automation-science-pack",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "copper-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "automation-science-pack",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "logistic-science-pack",
+        "time": 6,
+        "input": [
+            {
+                "itemId": "inserter",
+                "amount": 1
+            },
+            {
+                "itemId": "transport-belt",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "logistic-science-pack",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "lab",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 10
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "transport-belt",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "lab",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "stone-wall",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "stone-brick",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "stone-wall",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "assembling-machine-2",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "assembling-machine-1",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "assembling-machine-2",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "splitter",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "transport-belt",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "splitter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "underground-belt",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "transport-belt",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "underground-belt",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "loader",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "inserter",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "transport-belt",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "loader",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "car",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "engine-unit",
+                "amount": 8
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 20
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "car",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "engine-unit",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 1
+            },
+            {
+                "itemId": "pipe",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "engine-unit",
+                "amount": 1
+            }
+        ],
+        "category": "advanced-crafting"
+    },
+    {
+        "id": "iron-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 8
+            }
+        ],
+        "output": [
+            {
+                "itemId": "iron-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "big-electric-pole",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-stick",
+                "amount": 8
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "big-electric-pole",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "medium-electric-pole",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-stick",
+                "amount": 4
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "medium-electric-pole",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "shotgun",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 15
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "wood",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "shotgun",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "shotgun-shell",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "copper-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "shotgun-shell",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "piercing-rounds-magazine",
+        "time": 6,
+        "input": [
+            {
+                "itemId": "firearm-magazine",
+                "amount": 2
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "piercing-rounds-magazine",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "grenade",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "coal",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "grenade",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "steel-furnace",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 6
+            },
+            {
+                "itemId": "stone-brick",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "steel-furnace",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "gate",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "stone-wall",
+                "amount": 1
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "gate",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "heavy-armor",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "copper-plate",
+                "amount": 100
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 50
+            }
+        ],
+        "output": [
+            {
+                "itemId": "heavy-armor",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "steel-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 8
+            }
+        ],
+        "output": [
+            {
+                "itemId": "steel-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "fast-underground-belt",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 40
+            },
+            {
+                "itemId": "underground-belt",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "fast-underground-belt",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "fast-splitter",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "splitter",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "fast-splitter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "concrete",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "stone-brick",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-ore",
+                "amount": 1
+            },
+            {
+                "itemId": "water",
+                "amount": 100
+            }
+        ],
+        "output": [
+            {
+                "itemId": "concrete",
+                "amount": 10
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "hazard-concrete",
+        "time": 0.25,
+        "input": [
+            {
+                "itemId": "concrete",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "hazard-concrete",
+                "amount": 10
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "refined-concrete",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "concrete",
+                "amount": 20
+            },
+            {
+                "itemId": "iron-stick",
+                "amount": 8
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "water",
+                "amount": 100
+            }
+        ],
+        "output": [
+            {
+                "itemId": "refined-concrete",
+                "amount": 10
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "refined-hazard-concrete",
+        "time": 0.25,
+        "input": [
+            {
+                "itemId": "refined-concrete",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "refined-hazard-concrete",
+                "amount": 10
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "landfill",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "stone",
+                "amount": 50
+            }
+        ],
+        "output": [
+            {
+                "itemId": "landfill",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "fast-transport-belt",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "transport-belt",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "fast-transport-belt",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "solar-panel",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 15
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "solar-panel",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "rail",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "stone",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-stick",
+                "amount": 1
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rail",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "locomotive",
+        "time": 4,
+        "input": [
+            {
+                "itemId": "engine-unit",
+                "amount": 20
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 10
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 30
+            }
+        ],
+        "output": [
+            {
+                "itemId": "locomotive",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "cargo-wagon",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 20
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "cargo-wagon",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "rail-signal",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rail-signal",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "rail-chain-signal",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rail-chain-signal",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "train-stop",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 6
+            },
+            {
+                "itemId": "iron-stick",
+                "amount": 6
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 3
+            }
+        ],
+        "output": [
+            {
+                "itemId": "train-stop",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "copper-plate",
+        "time": 3.2,
+        "input": [
+            {
+                "itemId": "copper-ore",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "copper-plate",
+                "amount": 1
+            }
+        ],
+        "category": "smelting"
+    },
+    {
+        "id": "iron-plate",
+        "time": 3.2,
+        "input": [
+            {
+                "itemId": "iron-ore",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            }
+        ],
+        "category": "smelting"
+    },
+    {
+        "id": "stone-brick",
+        "time": 3.2,
+        "input": [
+            {
+                "itemId": "stone",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "stone-brick",
+                "amount": 1
+            }
+        ],
+        "category": "smelting"
+    },
+    {
+        "id": "steel-plate",
+        "time": 16,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            }
+        ],
+        "category": "smelting"
+    },
+    {
+        "id": "arithmetic-combinator",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "copper-cable",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "arithmetic-combinator",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "decider-combinator",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "copper-cable",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "decider-combinator",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "constant-combinator",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "copper-cable",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "constant-combinator",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "selector-combinator",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 2
+            },
+            {
+                "itemId": "decider-combinator",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "selector-combinator",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "power-switch",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "power-switch",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "programmable-speaker",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 3
+            },
+            {
+                "itemId": "iron-stick",
+                "amount": 4
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "programmable-speaker",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "poison-capsule",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 3
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "coal",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "poison-capsule",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "slowdown-capsule",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            },
+            {
+                "itemId": "coal",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "slowdown-capsule",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "cluster-grenade",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "grenade",
+                "amount": 7
+            },
+            {
+                "itemId": "explosives",
+                "amount": 5
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "cluster-grenade",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "defender-capsule",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "piercing-rounds-magazine",
+                "amount": 3
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 3
+            }
+        ],
+        "output": [
+            {
+                "itemId": "defender-capsule",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "distractor-capsule",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "defender-capsule",
+                "amount": 4
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 3
+            }
+        ],
+        "output": [
+            {
+                "itemId": "distractor-capsule",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "destroyer-capsule",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "distractor-capsule",
+                "amount": 4
+            },
+            {
+                "itemId": "speed-module",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "destroyer-capsule",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "cliff-explosives",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "explosives",
+                "amount": 10
+            },
+            {
+                "itemId": "grenade",
+                "amount": 1
+            },
+            {
+                "itemId": "barrel",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "cliff-explosives",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "uranium-rounds-magazine",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "piercing-rounds-magazine",
+                "amount": 1
+            },
+            {
+                "itemId": "uranium-238",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "uranium-rounds-magazine",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "rocket",
+        "time": 4,
+        "input": [
+            {
+                "itemId": "explosives",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rocket",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "explosive-rocket",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "rocket",
+                "amount": 1
+            },
+            {
+                "itemId": "explosives",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "explosive-rocket",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "atomic-bomb",
+        "time": 50,
+        "input": [
+            {
+                "itemId": "processing-unit",
+                "amount": 10
+            },
+            {
+                "itemId": "explosives",
+                "amount": 10
+            },
+            {
+                "itemId": "uranium-235",
+                "amount": 30
+            }
+        ],
+        "output": [
+            {
+                "itemId": "atomic-bomb",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "piercing-shotgun-shell",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "shotgun-shell",
+                "amount": 2
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "piercing-shotgun-shell",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "cannon-shell",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "plastic-bar",
+                "amount": 2
+            },
+            {
+                "itemId": "explosives",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "cannon-shell",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "explosive-cannon-shell",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "plastic-bar",
+                "amount": 2
+            },
+            {
+                "itemId": "explosives",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "explosive-cannon-shell",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "uranium-cannon-shell",
+        "time": 12,
+        "input": [
+            {
+                "itemId": "cannon-shell",
+                "amount": 1
+            },
+            {
+                "itemId": "uranium-238",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "uranium-cannon-shell",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "explosive-uranium-cannon-shell",
+        "time": 12,
+        "input": [
+            {
+                "itemId": "explosive-cannon-shell",
+                "amount": 1
+            },
+            {
+                "itemId": "uranium-238",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "explosive-uranium-cannon-shell",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "artillery-shell",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "explosive-cannon-shell",
+                "amount": 4
+            },
+            {
+                "itemId": "radar",
+                "amount": 1
+            },
+            {
+                "itemId": "explosives",
+                "amount": 8
+            }
+        ],
+        "output": [
+            {
+                "itemId": "artillery-shell",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "flamethrower-ammo",
+        "time": 6,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "crude-oil",
+                "amount": 100
+            }
+        ],
+        "output": [
+            {
+                "itemId": "flamethrower-ammo",
+                "amount": 1
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "express-transport-belt",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "fast-transport-belt",
+                "amount": 1
+            },
+            {
+                "itemId": "lubricant",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "express-transport-belt",
+                "amount": 1
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "assembling-machine-3",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "speed-module",
+                "amount": 4
+            },
+            {
+                "itemId": "assembling-machine-2",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "assembling-machine-3",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "tank",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "engine-unit",
+                "amount": 32
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 50
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 15
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "tank",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "spidertron",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "exoskeleton-equipment",
+                "amount": 4
+            },
+            {
+                "itemId": "fission-reactor-equipment",
+                "amount": 2
+            },
+            {
+                "itemId": "rocket-launcher",
+                "amount": 4
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 16
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 150
+            },
+            {
+                "itemId": "radar",
+                "amount": 2
+            },
+            {
+                "itemId": "efficiency-module-3",
+                "amount": 2
+            },
+            {
+                "itemId": "raw-fish",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "spidertron",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "fluid-wagon",
+        "time": 1.5,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 16
+            },
+            {
+                "itemId": "pipe",
+                "amount": 8
+            },
+            {
+                "itemId": "storage-tank",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "fluid-wagon",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "artillery-wagon",
+        "time": 4,
+        "input": [
+            {
+                "itemId": "engine-unit",
+                "amount": 64
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 40
+            },
+            {
+                "itemId": "pipe",
+                "amount": 16
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "artillery-wagon",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "modular-armor",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 30
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 50
+            }
+        ],
+        "output": [
+            {
+                "itemId": "modular-armor",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "power-armor",
+        "time": 20,
+        "input": [
+            {
+                "itemId": "processing-unit",
+                "amount": 40
+            },
+            {
+                "itemId": "electric-engine-unit",
+                "amount": 20
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 40
+            }
+        ],
+        "output": [
+            {
+                "itemId": "power-armor",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "power-armor-mk2",
+        "time": 25,
+        "input": [
+            {
+                "itemId": "efficiency-module-2",
+                "amount": 25
+            },
+            {
+                "itemId": "speed-module-2",
+                "amount": 25
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 60
+            },
+            {
+                "itemId": "electric-engine-unit",
+                "amount": 40
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 30
+            }
+        ],
+        "output": [
+            {
+                "itemId": "power-armor-mk2",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "flamethrower",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "flamethrower",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "land-mine",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "explosives",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "land-mine",
+                "amount": 4
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "rocket-launcher",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rocket-launcher",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "combat-shotgun",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 15
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "wood",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "combat-shotgun",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "chemical-science-pack",
+        "time": 24,
+        "input": [
+            {
+                "itemId": "engine-unit",
+                "amount": 2
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "sulfur",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "chemical-science-pack",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "military-science-pack",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "piercing-rounds-magazine",
+                "amount": 1
+            },
+            {
+                "itemId": "grenade",
+                "amount": 1
+            },
+            {
+                "itemId": "stone-wall",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "military-science-pack",
+                "amount": 2
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "production-science-pack",
+        "time": 21,
+        "input": [
+            {
+                "itemId": "electric-furnace",
+                "amount": 1
+            },
+            {
+                "itemId": "productivity-module",
+                "amount": 1
+            },
+            {
+                "itemId": "rail",
+                "amount": 30
+            }
+        ],
+        "output": [
+            {
+                "itemId": "production-science-pack",
+                "amount": 3
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "utility-science-pack",
+        "time": 21,
+        "input": [
+            {
+                "itemId": "low-density-structure",
+                "amount": 3
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 2
+            },
+            {
+                "itemId": "flying-robot-frame",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "utility-science-pack",
+                "amount": 3
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "express-underground-belt",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 80
+            },
+            {
+                "itemId": "fast-underground-belt",
+                "amount": 2
+            },
+            {
+                "itemId": "lubricant",
+                "amount": 40
+            }
+        ],
+        "output": [
+            {
+                "itemId": "express-underground-belt",
+                "amount": 2
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "fast-loader",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "fast-transport-belt",
+                "amount": 5
+            },
+            {
+                "itemId": "loader",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "fast-loader",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "express-loader",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "express-transport-belt",
+                "amount": 5
+            },
+            {
+                "itemId": "fast-loader",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "express-loader",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "express-splitter",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "fast-splitter",
+                "amount": 1
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 10
+            },
+            {
+                "itemId": "lubricant",
+                "amount": 80
+            }
+        ],
+        "output": [
+            {
+                "itemId": "express-splitter",
+                "amount": 1
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "advanced-circuit",
+        "time": 6,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            },
+            {
+                "itemId": "plastic-bar",
+                "amount": 2
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 4
+            }
+        ],
+        "output": [
+            {
+                "itemId": "advanced-circuit",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "processing-unit",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 20
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 2
+            },
+            {
+                "itemId": "sulfuric-acid",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "processing-unit",
+                "amount": 1
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "logistic-robot",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "flying-robot-frame",
+                "amount": 1
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "logistic-robot",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "construction-robot",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "flying-robot-frame",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "construction-robot",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "passive-provider-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-chest",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "passive-provider-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "active-provider-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-chest",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "active-provider-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "storage-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-chest",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "storage-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "buffer-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-chest",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "buffer-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "requester-chest",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-chest",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "requester-chest",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "rocket-silo",
+        "time": 30,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 1000
+            },
+            {
+                "itemId": "concrete",
+                "amount": 1000
+            },
+            {
+                "itemId": "pipe",
+                "amount": 100
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 200
+            },
+            {
+                "itemId": "electric-engine-unit",
+                "amount": 200
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rocket-silo",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "cargo-landing-pad",
+        "time": 30,
+        "input": [
+            {
+                "itemId": "concrete",
+                "amount": 200
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 25
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "cargo-landing-pad",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "roboport",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 45
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 45
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 45
+            }
+        ],
+        "output": [
+            {
+                "itemId": "roboport",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "substation",
+        "time": 0.5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 6
+            }
+        ],
+        "output": [
+            {
+                "itemId": "substation",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "accumulator",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "battery",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "accumulator",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "electric-furnace",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "stone-brick",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "electric-furnace",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "beacon",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "electronic-circuit",
+                "amount": 20
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 20
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "copper-cable",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "beacon",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "pumpjack",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "pipe",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "pumpjack",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "oil-refinery",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 15
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 10
+            },
+            {
+                "itemId": "stone-brick",
+                "amount": 10
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 10
+            },
+            {
+                "itemId": "pipe",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "oil-refinery",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "electric-engine-unit",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "engine-unit",
+                "amount": 1
+            },
+            {
+                "itemId": "lubricant",
+                "amount": 15
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 2
+            }
+        ],
+        "output": [
+            {
+                "itemId": "electric-engine-unit",
+                "amount": 1
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "flying-robot-frame",
+        "time": 20,
+        "input": [
+            {
+                "itemId": "electric-engine-unit",
+                "amount": 1
+            },
+            {
+                "itemId": "battery",
+                "amount": 2
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 3
+            }
+        ],
+        "output": [
+            {
+                "itemId": "flying-robot-frame",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "explosives",
+        "time": 4,
+        "input": [
+            {
+                "itemId": "sulfur",
+                "amount": 1
+            },
+            {
+                "itemId": "coal",
+                "amount": 1
+            },
+            {
+                "itemId": "water",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "explosives",
+                "amount": 2
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "battery",
+        "time": 4,
+        "input": [
+            {
+                "itemId": "sulfuric-acid",
+                "amount": 20
+            },
+            {
+                "itemId": "iron-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "battery",
+                "amount": 1
+            }
+        ],
+        "category": "chemistry"
+    },
+    {
+        "id": "storage-tank",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 20
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "storage-tank",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "pump",
+        "time": 2,
+        "input": [
+            {
+                "itemId": "engine-unit",
+                "amount": 1
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 1
+            },
+            {
+                "itemId": "pipe",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "pump",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "chemical-plant",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 5
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 5
+            },
+            {
+                "itemId": "electronic-circuit",
+                "amount": 5
+            },
+            {
+                "itemId": "pipe",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "chemical-plant",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "low-density-structure",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 2
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 20
+            },
+            {
+                "itemId": "plastic-bar",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "low-density-structure",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "rocket-fuel",
+        "time": 15,
+        "input": [
+            {
+                "itemId": "solid-fuel",
+                "amount": 10
+            },
+            {
+                "itemId": "light-oil",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rocket-fuel",
+                "amount": 1
+            }
+        ],
+        "category": "crafting-with-fluid"
+    },
+    {
+        "id": "rocket-part",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "processing-unit",
+                "amount": 10
+            },
+            {
+                "itemId": "low-density-structure",
+                "amount": 10
+            },
+            {
+                "itemId": "rocket-fuel",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "rocket-part",
+                "amount": 1
+            }
+        ],
+        "category": "rocket-building"
+    },
+    {
+        "id": "satellite",
+        "time": 5,
+        "input": [
+            {
+                "itemId": "low-density-structure",
+                "amount": 100
+            },
+            {
+                "itemId": "solar-panel",
+                "amount": 100
+            },
+            {
+                "itemId": "accumulator",
+                "amount": 100
+            },
+            {
+                "itemId": "radar",
+                "amount": 5
+            },
+            {
+                "itemId": "processing-unit",
+                "amount": 100
+            },
+            {
+                "itemId": "rocket-fuel",
+                "amount": 50
+            }
+        ],
+        "output": [
+            {
+                "itemId": "satellite",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "nuclear-reactor",
+        "time": 8,
+        "input": [
+            {
+                "itemId": "concrete",
+                "amount": 500
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 500
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 500
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 500
+            }
+        ],
+        "output": [
+            {
+                "itemId": "nuclear-reactor",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "centrifuge",
+        "time": 4,
+        "input": [
+            {
+                "itemId": "concrete",
+                "amount": 100
+            },
+            {
+                "itemId": "steel-plate",
+                "amount": 50
+            },
+            {
+                "itemId": "advanced-circuit",
+                "amount": 100
+            },
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 100
+            }
+        ],
+        "output": [
+            {
+                "itemId": "centrifuge",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "uranium-processing",
+        "time": 12,
+        "input": [
+            {
+                "itemId": "uranium-ore",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "uranium-235",
+                "amount": 0.007
+            },
+            {
+                "itemId": "uranium-238",
+                "amount": 0.993
+            }
+        ],
+        "category": "centrifuging"
+    },
+    {
+        "id": "kovarex-enrichment-process",
+        "time": 60,
+        "input": [
+            {
+                "itemId": "uranium-235",
+                "amount": 40
+            },
+            {
+                "itemId": "uranium-238",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "uranium-235",
+                "amount": 41
+            },
+            {
+                "itemId": "uranium-238",
+                "amount": 2
+            }
+        ],
+        "category": "centrifuging"
+    },
+    {
+        "id": "nuclear-fuel",
+        "time": 90,
+        "input": [
+            {
+                "itemId": "uranium-235",
+                "amount": 1
+            },
+            {
+                "itemId": "rocket-fuel",
+                "amount": 1
+            }
+        ],
+        "output": [
+            {
+                "itemId": "nuclear-fuel",
+                "amount": 1
+            }
+        ],
+        "category": "centrifuging"
+    },
+    {
+        "id": "nuclear-fuel-reprocessing",
+        "time": 60,
+        "input": [
+            {
+                "itemId": "depleted-uranium-fuel-cell",
+                "amount": 5
+            }
+        ],
+        "output": [
+            {
+                "itemId": "uranium-238",
+                "amount": 3
+            }
+        ],
+        "category": "centrifuging"
+    },
+    {
+        "id": "uranium-fuel-cell",
+        "time": 10,
+        "input": [
+            {
+                "itemId": "iron-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "uranium-235",
+                "amount": 1
+            },
+            {
+                "itemId": "uranium-238",
+                "amount": 19
+            }
+        ],
+        "output": [
+            {
+                "itemId": "uranium-fuel-cell",
+                "amount": 10
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "heat-exchanger",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 100
+            },
+            {
+                "itemId": "pipe",
+                "amount": 10
+            }
+        ],
+        "output": [
+            {
+                "itemId": "heat-exchanger",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "heat-pipe",
+        "time": 1,
+        "input": [
+            {
+                "itemId": "steel-plate",
+                "amount": 10
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "heat-pipe",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    },
+    {
+        "id": "steam-turbine",
+        "time": 3,
+        "input": [
+            {
+                "itemId": "iron-gear-wheel",
+                "amount": 50
+            },
+            {
+                "itemId": "copper-plate",
+                "amount": 50
+            },
+            {
+                "itemId": "pipe",
+                "amount": 20
+            }
+        ],
+        "output": [
+            {
+                "itemId": "steam-turbine",
+                "amount": 1
+            }
+        ],
+        "category": "crafting"
+    }
+]

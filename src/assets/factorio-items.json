@@ -1,0 +1,1238 @@
+[
+    {
+        "id": "stone-brick",
+        "icon": "stone-brick.png",
+        "subgroup": "terrain",
+        "order": "a[stone-brick]"
+    },
+    {
+        "id": "wood",
+        "icon": "wood.png",
+        "subgroup": "raw-resource",
+        "order": "a[wood]"
+    },
+    {
+        "id": "coal",
+        "icon": "coal.png",
+        "subgroup": "raw-resource",
+        "order": "b[coal]"
+    },
+    {
+        "id": "stone",
+        "icon": "stone.png",
+        "subgroup": "raw-resource",
+        "order": "d[stone]"
+    },
+    {
+        "id": "iron-ore",
+        "icon": "iron-ore.png",
+        "subgroup": "raw-resource",
+        "order": "e[iron-ore]"
+    },
+    {
+        "id": "copper-ore",
+        "icon": "copper-ore.png",
+        "subgroup": "raw-resource",
+        "order": "f[copper-ore]"
+    },
+    {
+        "id": "iron-plate",
+        "icon": "iron-plate.png",
+        "subgroup": "raw-material",
+        "order": "a[smelting]-a[iron-plate]"
+    },
+    {
+        "id": "copper-plate",
+        "icon": "copper-plate.png",
+        "subgroup": "raw-material",
+        "order": "a[smelting]-b[copper-plate]"
+    },
+    {
+        "id": "copper-cable",
+        "icon": "copper-cable.png",
+        "subgroup": "intermediate-product",
+        "order": "a[basic-intermediates]-c[copper-cable]"
+    },
+    {
+        "id": "iron-stick",
+        "icon": "iron-stick.png",
+        "subgroup": "intermediate-product",
+        "order": "a[basic-intermediates]-b[iron-stick]"
+    },
+    {
+        "id": "iron-gear-wheel",
+        "icon": "iron-gear-wheel.png",
+        "subgroup": "intermediate-product",
+        "order": "a[basic-intermediates]-a[iron-gear-wheel]"
+    },
+    {
+        "id": "electronic-circuit",
+        "icon": "electronic-circuit.png",
+        "subgroup": "intermediate-product",
+        "order": "b[circuits]-a[electronic-circuit]"
+    },
+    {
+        "id": "wooden-chest",
+        "icon": "wooden-chest.png",
+        "subgroup": "storage",
+        "order": "a[items]-a[wooden-chest]"
+    },
+    {
+        "id": "stone-furnace",
+        "icon": "stone-furnace.png",
+        "subgroup": "smelting-machine",
+        "order": "a[stone-furnace]"
+    },
+    {
+        "id": "burner-mining-drill",
+        "icon": "burner-mining-drill.png",
+        "subgroup": "extraction-machine",
+        "order": "a[items]-a[burner-mining-drill]"
+    },
+    {
+        "id": "electric-mining-drill",
+        "icon": "electric-mining-drill.png",
+        "subgroup": "extraction-machine",
+        "order": "a[items]-b[electric-mining-drill]"
+    },
+    {
+        "id": "burner-inserter",
+        "icon": "burner-inserter.png",
+        "subgroup": "inserter",
+        "order": "a[burner-inserter]"
+    },
+    {
+        "id": "inserter",
+        "icon": "inserter.png",
+        "subgroup": "inserter",
+        "order": "b[inserter]"
+    },
+    {
+        "id": "fast-inserter",
+        "icon": "fast-inserter.png",
+        "subgroup": "inserter",
+        "order": "d[fast-inserter]"
+    },
+    {
+        "id": "long-handed-inserter",
+        "icon": "long-handed-inserter.png",
+        "subgroup": "inserter",
+        "order": "c[long-handed-inserter]"
+    },
+    {
+        "id": "offshore-pump",
+        "icon": "offshore-pump.png",
+        "subgroup": "extraction-machine",
+        "order": "b[fluids]-a[offshore-pump]"
+    },
+    {
+        "id": "pipe",
+        "icon": "pipe.png",
+        "subgroup": "energy-pipe-distribution",
+        "order": "a[pipe]-a[pipe]"
+    },
+    {
+        "id": "boiler",
+        "icon": "boiler.png",
+        "subgroup": "energy",
+        "order": "b[steam-power]-a[boiler]"
+    },
+    {
+        "id": "steam-engine",
+        "icon": "steam-engine.png",
+        "subgroup": "energy",
+        "order": "b[steam-power]-b[steam-engine]"
+    },
+    {
+        "id": "small-electric-pole",
+        "icon": "small-electric-pole.png",
+        "subgroup": "energy-pipe-distribution",
+        "order": "a[energy]-a[small-electric-pole]"
+    },
+    {
+        "id": "radar",
+        "icon": "radar.png",
+        "subgroup": "defensive-structure",
+        "order": "d[radar]-a[radar]"
+    },
+    {
+        "id": "small-lamp",
+        "icon": "small-lamp.png",
+        "subgroup": "circuit-network",
+        "order": "a[light]-a[small-lamp]"
+    },
+    {
+        "id": "pipe-to-ground",
+        "icon": "pipe-to-ground.png",
+        "subgroup": "energy-pipe-distribution",
+        "order": "a[pipe]-b[pipe-to-ground]"
+    },
+    {
+        "id": "assembling-machine-1",
+        "icon": "assembling-machine-1.png",
+        "subgroup": "production-machine",
+        "order": "a[assembling-machine-1]"
+    },
+    {
+        "id": "assembling-machine-2",
+        "icon": "assembling-machine-2.png",
+        "subgroup": "production-machine",
+        "order": "b[assembling-machine-2]"
+    },
+    {
+        "id": "red-wire",
+        "icon": "new-red-wire-x56.png",
+        "subgroup": "spawnables",
+        "order": ""
+    },
+    {
+        "id": "green-wire",
+        "icon": "new-green-wire-x56.png",
+        "subgroup": "spawnables",
+        "order": ""
+    },
+    {
+        "id": "copper-wire",
+        "icon": "new-copper-wire-x56.png",
+        "subgroup": "spawnables",
+        "order": ""
+    },
+    {
+        "id": "raw-fish",
+        "icon": "fish.png",
+        "subgroup": "raw-resource",
+        "order": "h[raw-fish]"
+    },
+    {
+        "id": "repair-pack",
+        "icon": "repair-pack.png",
+        "subgroup": "tool",
+        "order": "b[repair]-a[repair-pack]"
+    },
+    {
+        "id": "stone-wall",
+        "icon": "wall.png",
+        "subgroup": "defensive-structure",
+        "order": "a[stone-wall]-a[stone-wall]"
+    },
+    {
+        "id": "lab",
+        "icon": "lab.png",
+        "subgroup": "production-machine",
+        "order": "z[lab]"
+    },
+    {
+        "id": "blueprint",
+        "icon": "blueprint.png",
+        "subgroup": "tool",
+        "order": "c[automated-construction]-a[blueprint]"
+    },
+    {
+        "id": "automation-science-pack",
+        "icon": "automation-science-pack.png",
+        "subgroup": "science-pack",
+        "order": "a[automation-science-pack]"
+    },
+    {
+        "id": "logistic-science-pack",
+        "icon": "logistic-science-pack.png",
+        "subgroup": "science-pack",
+        "order": "b[logistic-science-pack]"
+    },
+    {
+        "id": "steel-plate",
+        "icon": "steel-plate.png",
+        "subgroup": "raw-material",
+        "order": "a[smelting]-c[steel-plate]"
+    },
+    {
+        "id": "car",
+        "icon": "car.png",
+        "subgroup": "transport",
+        "order": "b[personal-transport]-a[car]"
+    },
+    {
+        "id": "engine-unit",
+        "icon": "engine-unit.png",
+        "subgroup": "intermediate-product",
+        "order": "c[advanced-intermediates]-a[engine-unit]"
+    },
+    {
+        "id": "electric-furnace",
+        "icon": "electric-furnace.png",
+        "subgroup": "smelting-machine",
+        "order": "c[electric-furnace]"
+    },
+    {
+        "id": "solid-fuel",
+        "icon": "solid-fuel.png",
+        "subgroup": "raw-material",
+        "order": "b[chemistry]-a[solid-fuel]"
+    },
+    {
+        "id": "rocket-fuel",
+        "icon": "rocket-fuel.png",
+        "subgroup": "intermediate-product",
+        "order": "d[rocket-parts]-b[rocket-fuel]"
+    },
+    {
+        "id": "iron-chest",
+        "icon": "iron-chest.png",
+        "subgroup": "storage",
+        "order": "a[items]-b[iron-chest]"
+    },
+    {
+        "id": "big-electric-pole",
+        "icon": "big-electric-pole.png",
+        "subgroup": "energy-pipe-distribution",
+        "order": "a[energy]-c[big-electric-pole]"
+    },
+    {
+        "id": "medium-electric-pole",
+        "icon": "medium-electric-pole.png",
+        "subgroup": "energy-pipe-distribution",
+        "order": "a[energy]-b[medium-electric-pole]"
+    },
+    {
+        "id": "grenade",
+        "icon": "grenade.png",
+        "subgroup": "capsule",
+        "order": "a[grenade]-a[normal]"
+    },
+    {
+        "id": "steel-furnace",
+        "icon": "steel-furnace.png",
+        "subgroup": "smelting-machine",
+        "order": "b[steel-furnace]"
+    },
+    {
+        "id": "gate",
+        "icon": "gate.png",
+        "subgroup": "defensive-structure",
+        "order": "a[wall]-b[gate]"
+    },
+    {
+        "id": "steel-chest",
+        "icon": "steel-chest.png",
+        "subgroup": "storage",
+        "order": "a[items]-c[steel-chest]"
+    },
+    {
+        "id": "solar-panel",
+        "icon": "solar-panel.png",
+        "subgroup": "energy",
+        "order": "d[solar-panel]-a[solar-panel]"
+    },
+    {
+        "id": "locomotive",
+        "icon": "locomotive.png",
+        "subgroup": "train-transport",
+        "order": "c[rolling-stock]-a[locomotive]"
+    },
+    {
+        "id": "cargo-wagon",
+        "icon": "cargo-wagon.png",
+        "subgroup": "train-transport",
+        "order": "c[rolling-stock]-b[cargo-wagon]"
+    },
+    {
+        "id": "rail",
+        "icon": "rail.png",
+        "subgroup": "train-transport",
+        "order": "a[rail]-a[rail]"
+    },
+    {
+        "id": "train-stop",
+        "icon": "train-stop.png",
+        "subgroup": "train-transport",
+        "order": "b[train-automation]-a[train-stop]"
+    },
+    {
+        "id": "rail-signal",
+        "icon": "rail-signal.png",
+        "subgroup": "train-transport",
+        "order": "b[train-automation]-b[rail-signal]"
+    },
+    {
+        "id": "rail-chain-signal",
+        "icon": "rail-chain-signal.png",
+        "subgroup": "train-transport",
+        "order": "b[train-automation]-c[rail-chain-signal]"
+    },
+    {
+        "id": "concrete",
+        "icon": "concrete.png",
+        "subgroup": "terrain",
+        "order": "b[concrete]-a[plain]"
+    },
+    {
+        "id": "refined-concrete",
+        "icon": "refined-concrete.png",
+        "subgroup": "terrain",
+        "order": "b[concrete]-c[refined]"
+    },
+    {
+        "id": "hazard-concrete",
+        "icon": "hazard-concrete.png",
+        "subgroup": "terrain",
+        "order": "b[concrete]-b[hazard]"
+    },
+    {
+        "id": "refined-hazard-concrete",
+        "icon": "refined-hazard-concrete.png",
+        "subgroup": "terrain",
+        "order": "b[concrete]-d[refined-hazard]"
+    },
+    {
+        "id": "landfill",
+        "icon": "landfill.png",
+        "subgroup": "terrain",
+        "order": "c[landfill]-a[dirt]"
+    },
+    {
+        "id": "accumulator",
+        "icon": "accumulator.png",
+        "subgroup": "energy",
+        "order": "e[accumulator]-a[accumulator]"
+    },
+    {
+        "id": "uranium-ore",
+        "icon": "uranium-ore.png",
+        "subgroup": "raw-resource",
+        "order": "g[uranium-ore]"
+    },
+    {
+        "id": "defender-capsule",
+        "icon": "defender-capsule.png",
+        "subgroup": "capsule",
+        "order": "d[defender]-b[capsule]"
+    },
+    {
+        "id": "transport-belt",
+        "icon": "transport-belt.png",
+        "subgroup": "belt",
+        "order": "a[transport-belt]-a[transport-belt]"
+    },
+    {
+        "id": "fast-transport-belt",
+        "icon": "fast-transport-belt.png",
+        "subgroup": "belt",
+        "order": "a[transport-belt]-b[fast-transport-belt]"
+    },
+    {
+        "id": "express-transport-belt",
+        "icon": "express-transport-belt.png",
+        "subgroup": "belt",
+        "order": "a[transport-belt]-c[express-transport-belt]"
+    },
+    {
+        "id": "bulk-inserter",
+        "icon": "bulk-inserter.png",
+        "subgroup": "inserter",
+        "order": "f[bulk-inserter]"
+    },
+    {
+        "id": "assembling-machine-3",
+        "icon": "assembling-machine-3.png",
+        "subgroup": "production-machine",
+        "order": "c[assembling-machine-3]"
+    },
+    {
+        "id": "fluid-wagon",
+        "icon": "fluid-wagon.png",
+        "subgroup": "train-transport",
+        "order": "c[rolling-stock]-c[fluid-wagon]"
+    },
+    {
+        "id": "artillery-wagon",
+        "icon": "artillery-wagon.png",
+        "subgroup": "train-transport",
+        "order": "c[rolling-stock]-d[artillery-wagon]"
+    },
+    {
+        "id": "tank",
+        "icon": "tank.png",
+        "subgroup": "transport",
+        "order": "b[personal-transport]-b[tank]"
+    },
+    {
+        "id": "chemical-science-pack",
+        "icon": "chemical-science-pack.png",
+        "subgroup": "science-pack",
+        "order": "d[chemical-science-pack]"
+    },
+    {
+        "id": "military-science-pack",
+        "icon": "military-science-pack.png",
+        "subgroup": "science-pack",
+        "order": "c[military-science-pack]"
+    },
+    {
+        "id": "production-science-pack",
+        "icon": "production-science-pack.png",
+        "subgroup": "science-pack",
+        "order": "e[production-science-pack]"
+    },
+    {
+        "id": "utility-science-pack",
+        "icon": "utility-science-pack.png",
+        "subgroup": "science-pack",
+        "order": "f[utility-science-pack]"
+    },
+    {
+        "id": "space-science-pack",
+        "icon": "space-science-pack.png",
+        "subgroup": "science-pack",
+        "order": "g[space-science-pack]"
+    },
+    {
+        "id": "underground-belt",
+        "icon": "underground-belt.png",
+        "subgroup": "belt",
+        "order": "b[underground-belt]-a[underground-belt]"
+    },
+    {
+        "id": "fast-underground-belt",
+        "icon": "fast-underground-belt.png",
+        "subgroup": "belt",
+        "order": "b[underground-belt]-b[fast-underground-belt]"
+    },
+    {
+        "id": "express-underground-belt",
+        "icon": "express-underground-belt.png",
+        "subgroup": "belt",
+        "order": "b[underground-belt]-c[express-underground-belt]"
+    },
+    {
+        "id": "splitter",
+        "icon": "splitter.png",
+        "subgroup": "belt",
+        "order": "c[splitter]-a[splitter]"
+    },
+    {
+        "id": "fast-splitter",
+        "icon": "fast-splitter.png",
+        "subgroup": "belt",
+        "order": "c[splitter]-b[fast-splitter]"
+    },
+    {
+        "id": "express-splitter",
+        "icon": "express-splitter.png",
+        "subgroup": "belt",
+        "order": "c[splitter]-c[express-splitter]"
+    },
+    {
+        "id": "advanced-circuit",
+        "icon": "advanced-circuit.png",
+        "subgroup": "intermediate-product",
+        "order": "b[circuits]-b[advanced-circuit]"
+    },
+    {
+        "id": "processing-unit",
+        "icon": "processing-unit.png",
+        "subgroup": "intermediate-product",
+        "order": "b[circuits]-c[processing-unit]"
+    },
+    {
+        "id": "logistic-robot",
+        "icon": "logistic-robot.png",
+        "subgroup": "logistic-network",
+        "order": "a[robot]-a[logistic-robot]"
+    },
+    {
+        "id": "construction-robot",
+        "icon": "construction-robot.png",
+        "subgroup": "logistic-network",
+        "order": "a[robot]-b[construction-robot]"
+    },
+    {
+        "id": "passive-provider-chest",
+        "icon": "passive-provider-chest.png",
+        "subgroup": "logistic-network",
+        "order": "b[storage]-c[passive-provider-chest]"
+    },
+    {
+        "id": "active-provider-chest",
+        "icon": "active-provider-chest.png",
+        "subgroup": "logistic-network",
+        "order": "b[storage]-c[active-provider-chest]"
+    },
+    {
+        "id": "storage-chest",
+        "icon": "storage-chest.png",
+        "subgroup": "logistic-network",
+        "order": "b[storage]-c[storage-chest]"
+    },
+    {
+        "id": "buffer-chest",
+        "icon": "buffer-chest.png",
+        "subgroup": "logistic-network",
+        "order": "b[storage]-d[buffer-chest]"
+    },
+    {
+        "id": "requester-chest",
+        "icon": "requester-chest.png",
+        "subgroup": "logistic-network",
+        "order": "b[storage]-e[requester-chest]"
+    },
+    {
+        "id": "rocket-silo",
+        "icon": "rocket-silo.png",
+        "subgroup": "space-related",
+        "order": "a[rocket-silo]"
+    },
+    {
+        "id": "cargo-landing-pad",
+        "icon": "cargo-landing-pad.png",
+        "subgroup": "space-related",
+        "order": "c[cargo-landing-pad]"
+    },
+    {
+        "id": "roboport",
+        "icon": "roboport.png",
+        "subgroup": "logistic-network",
+        "order": "c[signal]-a[roboport]"
+    },
+    {
+        "id": "substation",
+        "icon": "substation.png",
+        "subgroup": "energy-pipe-distribution",
+        "order": "a[energy]-d[substation]"
+    },
+    {
+        "id": "beacon",
+        "icon": "beacon.png",
+        "subgroup": "module",
+        "order": "a[beacon]"
+    },
+    {
+        "id": "storage-tank",
+        "icon": "storage-tank.png",
+        "subgroup": "storage",
+        "order": "b[fluid]-a[storage-tank]"
+    },
+    {
+        "id": "pump",
+        "icon": "pump.png",
+        "subgroup": "energy-pipe-distribution",
+        "order": "b[pipe]-c[pump]"
+    },
+    {
+        "id": "upgrade-planner",
+        "icon": "upgrade-planner.png",
+        "subgroup": "tool",
+        "order": "c[automated-construction]-c[upgrade-planner]"
+    },
+    {
+        "id": "deconstruction-planner",
+        "icon": "deconstruction-planner.png",
+        "subgroup": "tool",
+        "order": "c[automated-construction]-b[deconstruction-planner]"
+    },
+    {
+        "id": "blueprint-book",
+        "icon": "blueprint-book.png",
+        "subgroup": "tool",
+        "order": "c[automated-construction]-d[blueprint-book]"
+    },
+    {
+        "id": "pumpjack",
+        "icon": "pumpjack.png",
+        "subgroup": "extraction-machine",
+        "order": "b[fluids]-b[pumpjack]"
+    },
+    {
+        "id": "oil-refinery",
+        "icon": "oil-refinery.png",
+        "subgroup": "production-machine",
+        "order": "d[refinery]"
+    },
+    {
+        "id": "chemical-plant",
+        "icon": "chemical-plant.png",
+        "subgroup": "production-machine",
+        "order": "e[chemical-plant]"
+    },
+    {
+        "id": "sulfur",
+        "icon": "sulfur.png",
+        "subgroup": "raw-material",
+        "order": "b[chemistry]-c[sulfur]"
+    },
+    {
+        "id": "barrel",
+        "icon": "empty-barrel.png",
+        "subgroup": "intermediate-product",
+        "order": "a[basic-intermediates]-d[empty-barrel]"
+    },
+    {
+        "id": "plastic-bar",
+        "icon": "plastic-bar.png",
+        "subgroup": "raw-material",
+        "order": "b[chemistry]-b[plastic-bar]"
+    },
+    {
+        "id": "electric-engine-unit",
+        "icon": "electric-engine-unit.png",
+        "subgroup": "intermediate-product",
+        "order": "c[advanced-intermediates]-b[electric-engine-unit]"
+    },
+    {
+        "id": "explosives",
+        "icon": "explosives.png",
+        "subgroup": "raw-material",
+        "order": "b[chemistry]-e[explosives]"
+    },
+    {
+        "id": "battery",
+        "icon": "battery.png",
+        "subgroup": "raw-material",
+        "order": "b[chemistry]-d[battery]"
+    },
+    {
+        "id": "flying-robot-frame",
+        "icon": "flying-robot-frame.png",
+        "subgroup": "intermediate-product",
+        "order": "c[advanced-intermediates]-c[flying-robot-frame]"
+    },
+    {
+        "id": "low-density-structure",
+        "icon": "low-density-structure.png",
+        "subgroup": "intermediate-product",
+        "order": "d[rocket-parts]-a[low-density-structure]"
+    },
+    {
+        "id": "nuclear-fuel",
+        "icon": "nuclear-fuel.png",
+        "subgroup": "uranium-processing",
+        "order": "r[uranium-processing]-e[nuclear-fuel]"
+    },
+    {
+        "id": "rocket-part",
+        "icon": "rocket-part.png",
+        "subgroup": "intermediate-product",
+        "order": "d[rocket-parts]-d[rocket-part]"
+    },
+    {
+        "id": "satellite",
+        "icon": "satellite.png",
+        "subgroup": "space-related",
+        "order": "d[rocket-parts]-e[satellite]"
+    },
+    {
+        "id": "spidertron",
+        "icon": "spidertron.png",
+        "subgroup": "transport",
+        "order": "b[personal-transport]-c[spidertron]-a[spider]"
+    },
+    {
+        "id": "spidertron-remote",
+        "icon": "spidertron-remote.png",
+        "subgroup": "spawnables",
+        "order": ""
+    },
+    {
+        "id": "nuclear-reactor",
+        "icon": "nuclear-reactor.png",
+        "subgroup": "energy",
+        "order": "f[nuclear-energy]-a[reactor]"
+    },
+    {
+        "id": "uranium-235",
+        "icon": "uranium-235.png",
+        "subgroup": "uranium-processing",
+        "order": "a[uranium-processing]-b[uranium-235]"
+    },
+    {
+        "id": "uranium-238",
+        "icon": "uranium-238.png",
+        "subgroup": "uranium-processing",
+        "order": "a[uranium-processing]-c[uranium-238]"
+    },
+    {
+        "id": "centrifuge",
+        "icon": "centrifuge.png",
+        "subgroup": "production-machine",
+        "order": "f[centrifuge]"
+    },
+    {
+        "id": "uranium-fuel-cell",
+        "icon": "uranium-fuel-cell.png",
+        "subgroup": "uranium-processing",
+        "order": "b[uranium-products]-a[uranium-fuel-cell]"
+    },
+    {
+        "id": "depleted-uranium-fuel-cell",
+        "icon": "depleted-uranium-fuel-cell.png",
+        "subgroup": "uranium-processing",
+        "order": "b[uranium-products]-b[depleted-uranium-fuel-cell]"
+    },
+    {
+        "id": "heat-exchanger",
+        "icon": "heat-boiler.png",
+        "subgroup": "energy",
+        "order": "f[nuclear-energy]-c[heat-exchanger]"
+    },
+    {
+        "id": "steam-turbine",
+        "icon": "steam-turbine.png",
+        "subgroup": "energy",
+        "order": "f[nuclear-energy]-d[steam-turbine]"
+    },
+    {
+        "id": "heat-pipe",
+        "icon": "heat-pipe.png",
+        "subgroup": "energy",
+        "order": "f[nuclear-energy]-b[heat-pipe]"
+    },
+    {
+        "id": "speed-module",
+        "icon": "speed-module.png",
+        "subgroup": "module",
+        "order": "a[speed]-a[speed-module-1]"
+    },
+    {
+        "id": "speed-module-2",
+        "icon": "speed-module-2.png",
+        "subgroup": "module",
+        "order": "a[speed]-b[speed-module-2]"
+    },
+    {
+        "id": "speed-module-3",
+        "icon": "speed-module-3.png",
+        "subgroup": "module",
+        "order": "a[speed]-c[speed-module-3]"
+    },
+    {
+        "id": "efficiency-module",
+        "icon": "efficiency-module.png",
+        "subgroup": "module",
+        "order": "c[efficiency]-a[efficiency-module-1]"
+    },
+    {
+        "id": "efficiency-module-2",
+        "icon": "efficiency-module-2.png",
+        "subgroup": "module",
+        "order": "c[efficiency]-b[efficiency-module-2]"
+    },
+    {
+        "id": "efficiency-module-3",
+        "icon": "efficiency-module-3.png",
+        "subgroup": "module",
+        "order": "c[efficiency]-c[efficiency-module-3]"
+    },
+    {
+        "id": "productivity-module",
+        "icon": "productivity-module.png",
+        "subgroup": "module",
+        "order": "c[productivity]-a[productivity-module-1]"
+    },
+    {
+        "id": "productivity-module-2",
+        "icon": "productivity-module-2.png",
+        "subgroup": "module",
+        "order": "c[productivity]-b[productivity-module-2]"
+    },
+    {
+        "id": "productivity-module-3",
+        "icon": "productivity-module-3.png",
+        "subgroup": "module",
+        "order": "c[productivity]-c[productivity-module-3]"
+    },
+    {
+        "id": "uranium-rounds-magazine",
+        "icon": "uranium-rounds-magazine.png",
+        "subgroup": "ammo",
+        "order": "a[basic-clips]-c[uranium-rounds-magazine]"
+    },
+    {
+        "id": "flamethrower-ammo",
+        "icon": "flamethrower-ammo.png",
+        "subgroup": "ammo",
+        "order": "e[flamethrower]"
+    },
+    {
+        "id": "rocket",
+        "icon": "rocket.png",
+        "subgroup": "ammo",
+        "order": "d[rocket-launcher]-a[basic]"
+    },
+    {
+        "id": "explosive-rocket",
+        "icon": "explosive-rocket.png",
+        "subgroup": "ammo",
+        "order": "d[rocket-launcher]-b[explosive]"
+    },
+    {
+        "id": "atomic-bomb",
+        "icon": "atomic-bomb.png",
+        "subgroup": "ammo",
+        "order": "d[rocket-launcher]-d[atomic-bomb]"
+    },
+    {
+        "id": "piercing-shotgun-shell",
+        "icon": "piercing-shotgun-shell.png",
+        "subgroup": "ammo",
+        "order": "b[shotgun]-b[piercing]"
+    },
+    {
+        "id": "cannon-shell",
+        "icon": "cannon-shell.png",
+        "subgroup": "ammo",
+        "order": "d[cannon-shell]-a[basic]"
+    },
+    {
+        "id": "explosive-cannon-shell",
+        "icon": "explosive-cannon-shell.png",
+        "subgroup": "ammo",
+        "order": "d[cannon-shell]-c[explosive]"
+    },
+    {
+        "id": "uranium-cannon-shell",
+        "icon": "uranium-cannon-shell.png",
+        "subgroup": "ammo",
+        "order": "d[cannon-shell]-c[uranium]"
+    },
+    {
+        "id": "explosive-uranium-cannon-shell",
+        "icon": "explosive-uranium-cannon-shell.png",
+        "subgroup": "ammo",
+        "order": "d[explosive-cannon-shell]-c[uranium]"
+    },
+    {
+        "id": "artillery-shell",
+        "icon": "artillery-shell.png",
+        "subgroup": "ammo",
+        "order": "d[explosive-cannon-shell]-d[artillery]"
+    },
+    {
+        "id": "flamethrower",
+        "icon": "flamethrower.png",
+        "subgroup": "gun",
+        "order": "e[flamethrower]"
+    },
+    {
+        "id": "land-mine",
+        "icon": "land-mine.png",
+        "subgroup": "defensive-structure",
+        "order": "f[land-mine]"
+    },
+    {
+        "id": "rocket-launcher",
+        "icon": "rocket-launcher.png",
+        "subgroup": "gun",
+        "order": "d[rocket-launcher]"
+    },
+    {
+        "id": "combat-shotgun",
+        "icon": "combat-shotgun.png",
+        "subgroup": "gun",
+        "order": "b[shotgun]-a[combat]"
+    },
+    {
+        "id": "modular-armor",
+        "icon": "modular-armor.png",
+        "subgroup": "armor",
+        "order": "c[modular-armor]"
+    },
+    {
+        "id": "power-armor",
+        "icon": "power-armor.png",
+        "subgroup": "armor",
+        "order": "d[power-armor]"
+    },
+    {
+        "id": "power-armor-mk2",
+        "icon": "power-armor-mk2.png",
+        "subgroup": "armor",
+        "order": "e[power-armor-mk2]"
+    },
+    {
+        "id": "cluster-grenade",
+        "icon": "cluster-grenade.png",
+        "subgroup": "capsule",
+        "order": "a[grenade]-b[cluster]"
+    },
+    {
+        "id": "poison-capsule",
+        "icon": "poison-capsule.png",
+        "subgroup": "capsule",
+        "order": "b[poison-capsule]"
+    },
+    {
+        "id": "slowdown-capsule",
+        "icon": "slowdown-capsule.png",
+        "subgroup": "capsule",
+        "order": "c[slowdown-capsule]"
+    },
+    {
+        "id": "distractor-capsule",
+        "icon": "distractor-capsule.png",
+        "subgroup": "capsule",
+        "order": "e[distractor]-b[capsule]"
+    },
+    {
+        "id": "destroyer-capsule",
+        "icon": "destroyer-capsule.png",
+        "subgroup": "capsule",
+        "order": "f[destroyer]-b[capsule]"
+    },
+    {
+        "id": "cliff-explosives",
+        "icon": "cliff-explosives.png",
+        "subgroup": "terrain",
+        "order": "d[cliff-explosives]"
+    },
+    {
+        "id": "firearm-magazine",
+        "icon": "firearm-magazine.png",
+        "subgroup": "ammo",
+        "order": "a[basic-clips]-a[firearm-magazine]"
+    },
+    {
+        "id": "piercing-rounds-magazine",
+        "icon": "piercing-rounds-magazine.png",
+        "subgroup": "ammo",
+        "order": "a[basic-clips]-b[piercing-rounds-magazine]"
+    },
+    {
+        "id": "shotgun-shell",
+        "icon": "shotgun-shell.png",
+        "subgroup": "ammo",
+        "order": "b[shotgun]-a[basic]"
+    },
+    {
+        "id": "light-armor",
+        "icon": "light-armor.png",
+        "subgroup": "armor",
+        "order": "a[light-armor]"
+    },
+    {
+        "id": "heavy-armor",
+        "icon": "heavy-armor.png",
+        "subgroup": "armor",
+        "order": "b[heavy-armor]"
+    },
+    {
+        "id": "pistol",
+        "icon": "pistol.png",
+        "subgroup": "gun",
+        "order": "a[basic-clips]-a[pistol]"
+    },
+    {
+        "id": "submachine-gun",
+        "icon": "submachine-gun.png",
+        "subgroup": "gun",
+        "order": "a[basic-clips]-b[submachine-gun]"
+    },
+    {
+        "id": "shotgun",
+        "icon": "shotgun.png",
+        "subgroup": "gun",
+        "order": "b[shotgun]-a[basic]"
+    },
+    {
+        "id": "solar-panel-equipment",
+        "icon": "solar-panel-equipment.png",
+        "subgroup": "equipment",
+        "order": "a[energy-source]-a[solar-panel]"
+    },
+    {
+        "id": "fission-reactor-equipment",
+        "icon": "fission-reactor-equipment.png",
+        "subgroup": "equipment",
+        "order": "a[energy-source]-b[fission-reactor]"
+    },
+    {
+        "id": "battery-equipment",
+        "icon": "battery-equipment.png",
+        "subgroup": "equipment",
+        "order": "b[battery]-a[battery-equipment]"
+    },
+    {
+        "id": "battery-mk2-equipment",
+        "icon": "battery-mk2-equipment.png",
+        "subgroup": "equipment",
+        "order": "b[battery]-b[battery-equipment-mk2]"
+    },
+    {
+        "id": "belt-immunity-equipment",
+        "icon": "belt-immunity-equipment.png",
+        "subgroup": "utility-equipment",
+        "order": "c[belt-immunity]-a[belt-immunity]"
+    },
+    {
+        "id": "exoskeleton-equipment",
+        "icon": "exoskeleton-equipment.png",
+        "subgroup": "utility-equipment",
+        "order": "d[exoskeleton]-a[exoskeleton-equipment]"
+    },
+    {
+        "id": "personal-roboport-equipment",
+        "icon": "personal-roboport-equipment.png",
+        "subgroup": "utility-equipment",
+        "order": "e[robotics]-a[personal-roboport-equipment]"
+    },
+    {
+        "id": "personal-roboport-mk2-equipment",
+        "icon": "personal-roboport-mk2-equipment.png",
+        "subgroup": "utility-equipment",
+        "order": "e[robotics]-b[personal-roboport-mk2-equipment]"
+    },
+    {
+        "id": "night-vision-equipment",
+        "icon": "night-vision-equipment.png",
+        "subgroup": "utility-equipment",
+        "order": "f[night-vision]-a[night-vision-equipment]"
+    },
+    {
+        "id": "energy-shield-equipment",
+        "icon": "energy-shield-equipment.png",
+        "subgroup": "military-equipment",
+        "order": "a[shield]-a[energy-shield-equipment]"
+    },
+    {
+        "id": "energy-shield-mk2-equipment",
+        "icon": "energy-shield-mk2-equipment.png",
+        "subgroup": "military-equipment",
+        "order": "a[shield]-b[energy-shield-equipment-mk2]"
+    },
+    {
+        "id": "personal-laser-defense-equipment",
+        "icon": "personal-laser-defense-equipment.png",
+        "subgroup": "military-equipment",
+        "order": "b[active-defense]-a[personal-laser-defense-equipment]"
+    },
+    {
+        "id": "discharge-defense-equipment",
+        "icon": "discharge-defense-equipment.png",
+        "subgroup": "military-equipment",
+        "order": "b[active-defense]-b[discharge-defense-equipment]-a[equipment]"
+    },
+    {
+        "id": "discharge-defense-remote",
+        "icon": "discharge-defense-equipment-controller.png",
+        "subgroup": "spawnables",
+        "order": "b[active-defense]-b[discharge-defense-equipment]-b[remote]"
+    },
+    {
+        "id": "gun-turret",
+        "icon": "gun-turret.png",
+        "subgroup": "turret",
+        "order": "b[turret]-a[gun-turret]"
+    },
+    {
+        "id": "laser-turret",
+        "icon": "laser-turret.png",
+        "subgroup": "turret",
+        "order": "b[turret]-b[laser-turret]"
+    },
+    {
+        "id": "flamethrower-turret",
+        "icon": "flamethrower-turret.png",
+        "subgroup": "turret",
+        "order": "b[turret]-c[flamethrower-turret]"
+    },
+    {
+        "id": "artillery-turret",
+        "icon": "artillery-turret.png",
+        "subgroup": "turret",
+        "order": "b[turret]-d[artillery-turret]-a[turret]"
+    },
+    {
+        "id": "artillery-targeting-remote",
+        "icon": "artillery-targeting-remote.png",
+        "subgroup": "spawnables",
+        "order": "b[turret]-d[artillery-turret]-b[remote]"
+    },
+    {
+        "id": "arithmetic-combinator",
+        "icon": "arithmetic-combinator.png",
+        "subgroup": "circuit-network",
+        "order": "c[combinators]-a[arithmetic-combinator]"
+    },
+    {
+        "id": "decider-combinator",
+        "icon": "decider-combinator.png",
+        "subgroup": "circuit-network",
+        "order": "c[combinators]-b[decider-combinator]"
+    },
+    {
+        "id": "constant-combinator",
+        "icon": "constant-combinator.png",
+        "subgroup": "circuit-network",
+        "order": "c[combinators]-d[constant-combinator]"
+    },
+    {
+        "id": "selector-combinator",
+        "icon": "selector-combinator.png",
+        "subgroup": "circuit-network",
+        "order": "c[combinators]-c[selector-combinator]"
+    },
+    {
+        "id": "power-switch",
+        "icon": "power-switch.png",
+        "subgroup": "circuit-network",
+        "order": "d[other]-a[power-switch]"
+    },
+    {
+        "id": "programmable-speaker",
+        "icon": "programmable-speaker.png",
+        "subgroup": "circuit-network",
+        "order": "d[other]-b[programmable-speaker]"
+    },
+    {
+        "id": "display-panel",
+        "icon": "display-panel.png",
+        "subgroup": "circuit-network",
+        "order": "s[display-panel]"
+    },
+    {
+        "id": "water",
+        "icon": "water.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-a[water]-a[water]"
+    },
+    {
+        "id": "steam",
+        "icon": "steam.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-a[water]-b[steam]"
+    },
+    {
+        "id": "sulfuric-acid",
+        "icon": "sulfuric-acid.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-b[oil]-f[sulfuric-acid]"
+    },
+    {
+        "id": "crude-oil",
+        "icon": "crude-oil.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-b[oil]-a[crude-oil]"
+    },
+    {
+        "id": "heavy-oil",
+        "icon": "heavy-oil.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-b[oil]-d[heavy-oil]"
+    },
+    {
+        "id": "light-oil",
+        "icon": "light-oil.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-b[oil]-c[light-oil]"
+    },
+    {
+        "id": "petroleum-gas",
+        "icon": "petroleum-gas.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-b[oil]-b[petroleum-gas]"
+    },
+    {
+        "id": "lubricant",
+        "icon": "lubricant.png",
+        "subgroup": "fluid",
+        "order": "a[fluid]-b[oil]-e[lubricant]"
+    }
+]

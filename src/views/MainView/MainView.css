@@ -1,0 +1,14 @@
+.graph-flow {
+  --bg-color: #121212;
+  background-color: var(--bg-color);
+}
+
+.graph-edge .react-flow__edge-text {
+  font-size: 32px;
+  font-weight: bold;
+  fill: var(--text);
+}
+
+.graph-edge .react-flow__edge-textbg {
+  fill: var(--bg-color);
+}
